@@ -1,0 +1,71 @@
+############################
+# Core LLM / RAG Frameworks
+############################
+langchain>=0.2.0
+crewai>=0.28.0
+sentence-transformers>=2.6.0
+
+############################
+# PDF Parsing & OCR
+############################
+pymupdf>=1.24.0         # aka fitz - fast parsing
+pdfminer.six>=20231228
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+layoutparser>=0.3.4
+opencv-python>=4.9.0.80
+camelot-py[cv]>=0.11.0  # for table extraction (requires ghostscript installed separately)
+
+############################
+# AWS + Cloud Integrations
+############################
+boto3>=1.34.0            # AWS SQS, Textract, etc.
+
+############################
+# Vector Databases
+############################
+pinecone-client>=3.2.0   # if using Pinecone
+chromadb>=0.4.22         # fallback local vector DB
+# weaviate-client>=4.5.5 # optional alternative
+# pymilvus>=2.4.1        # optional alternative
+
+############################
+# Relational / ORM / DB
+############################
+psycopg2-binary>=2.9.9   # Postgres / Neon
+sqlalchemy>=2.0.29
+
+############################
+# Task Queue / Messaging
+############################
+pika>=1.3.2              # if using RabbitMQ locally
+# or use just boto3 for AWS SQS (already above)
+
+############################
+# APIs / Ticketing
+############################
+jira>=3.8.0
+requests>=2.31.0
+
+############################
+# Report Generation
+############################
+markdown2>=2.4.13
+reportlab>=4.1.0
+python-docx>=1.1.2
+
+############################
+# Logging / Monitoring
+############################
+loguru>=0.7.2
+
+############################
+# Web / Admin UI (optional)
+############################
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.1
+
+############################
+# Testing
+############################
+pytest>=8.1.1
